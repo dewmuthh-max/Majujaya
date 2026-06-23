@@ -1,3 +1,10 @@
+USERNAME & PW
+admin : admin123
+Frank Sales : frank123
+Grego sales : grego123
+manager : manager123
+
+
 ###################
 What is CodeIgniter
 ###################
